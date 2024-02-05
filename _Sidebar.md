@@ -1,5 +1,5 @@
 #### Modelo conceptual
-* [Modelo conceptual] (Modelo-Conceptual)
+* [Modelo conceptual](Modelo-Conceptual)
 ----------
 #### Historias de Usuario
 * Historias de Usuario (HU)
